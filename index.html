@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Azka Emo — Portfolio</title>
+<meta name="description" content="Portfolio of Azka Emo — Biotechnology undergraduate specializing in molecular genetics, microbiology, and applied bioinformatics." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Lora:ital,wght@0,400;1,400;1,500&family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+<style>
+h1.name{ font-family: var(--serif); font-weight:600; }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-brand">AZKA<span>·</span>EMO</a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li class="nav-item">
+        <a href="academic.html" class="nav-link">Academic
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="academic.html#education">Education</a>
+          <a href="academic.html#thesis">Thesis</a>
+          <a href="academic.html#credentials">Certificates &amp; Patents</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="experience.html" class="nav-link">Experience
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="experience.html#ums">Universiti Malaysia Sabah</a>
+          <a href="experience.html#undip">Diponegoro University</a>
+          <a href="experience.html#bbpom">BBPOM Semarang</a>
+        </div>
+      </li>
+      <li><a href="skill.html" class="nav-link">Skills</a></li>
+      <li><a href="project.html" class="nav-link">Research &amp; Honors</a></li>
+    </ul>
+    <div class="nav-social">
+      <a href="mailto:azka.emo79@gmail.com" aria-label="Email">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      </a>
+      <a href="http://www.linkedin.com/in/azkaemo" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ========== HERO: ID BADGE ========== -->
+<section class="badge-stage" id="home">
+  <div class="badge-parallax clickable" tabindex="0" role="button" data-open-modal="modal-about" aria-label="Open About Me">
+    <svg class="lanyard-graphic" viewBox="0 0 60 132" aria-hidden="true">
+      <rect x="21" y="0" width="18" height="58" rx="3" fill="#2B2226"/>
+      <path d="M21 56 L39 56 L34 70 L26 70 Z" fill="#2B2226"/>
+      <ellipse cx="30" cy="83" rx="12" ry="14" fill="none" stroke="#AEB6BA" stroke-width="4.5"/>
+      <rect x="22" y="94" width="16" height="30" rx="8" fill="#AEB6BA"/>
+      <circle cx="30" cy="122" r="4.5" fill="#8D969B"/>
+    </svg>
+
+    <div class="id-card">
+      <div class="id-card-slots"><span></span><span></span></div>
+      <div class="id-card-face">
+        <div class="id-script">Portfolio</div>
+        <div class="id-name-row">
+          <span class="id-name">Azka Emo</span>
+        </div>
+      </div>
+    </div>
+    <div class="badge-hint">Click to view About Me</div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ME MODAL ========== -->
+<div class="modal-overlay" id="modal-about">
+  <div class="modal modal-about">
+    <button class="modal-close" aria-label="Close"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
+    <div class="about-modal-grid">
+      <div class="photo-slot photo-slot--round photo-slot--filled about-photo">
+        <img src="images/profile.jpg" alt="Azka Emo">
+      </div>
+      <div>
+        <div class="modal-eyebrow">About Me</div>
+        <h3 style="font-family:var(--serif); font-size:26px; font-weight:600; margin-bottom:16px;">Azka Emo</h3>
+        <p style="font-size:14.5px; color:var(--ink-soft); margin-bottom:14px;">I am a Biotechnology graduate with hands-on experience through academic research, laboratory internships, and professional laboratory environments.</p>
+        <p style="font-size:14.5px; color:var(--ink-soft); margin-bottom:14px;">My research experience includes molecular characterization of 30 <i>Burkholderia pseudomallei</i> isolates associated with melioidosis outbreaks in Sabah, Malaysia, supported by molecular techniques including PCR, sequencing, and DNA analysis. I also gained microbial quality testing experience at BPOM for pharmaceutical and cosmetic products, and conducted undergraduate research on <i>Aloe</i> sp. using GC-MS and molecular docking to investigate its hepatoprotective potential.</p>
+        <p style="font-size:14.5px; color:var(--ink-soft);">In addition, I have also served as a laboratory assistant, speaker, and scientific presenter, with experience contributing to funded research and innovation projects.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== QUICK LINKS ========== -->
+<section class="section section-spacious" id="overview">
+  <div class="container animate">
+    <div class="section-head"><h2>Explore the Portfolio</h2><span class="section-num">01 / Sections</span></div>
+    <div class="grid-3">
+      <a href="academic.html" class="summary-card">
+        <div class="card-num">ACADEMIC</div>
+        <h3>Education &amp; Credentials</h3>
+        <p>Diponegoro University, GPA 3.71, certificates, patents &amp; copyrights, and current thesis research.</p>
+        <div class="card-arrow">View academic background →</div>
+      </a>
+      <a href="experience.html" class="summary-card">
+        <div class="card-num">EXPERIENCE</div>
+        <h3>Lab &amp; Field Work</h3>
+        <p>Research internships and lab assistant roles across Malaysia and Indonesia.</p>
+        <div class="card-arrow">View experience →</div>
+      </a>
+      <a href="project.html" class="summary-card">
+        <div class="card-num">RESEARCH</div>
+        <h3>Honors &amp; Projects</h3>
+        <p>Funded research, national competitions, and an international silver medal.</p>
+        <div class="card-arrow">View research &amp; honors →</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS PREVIEW ========== -->
+<section class="section-alt section-spacious" id="skills-summary">
+  <div class="container animate">
+    <div class="section-head"><h2>Skills &amp; Expertise</h2><span class="section-num">02 / Toolkit</span></div>
+    <div class="grid-2">
+      <div>
+        <h4 style="font-family:var(--mono); font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:10px;">Laboratory &amp; Bioinformatics</h4>
+        <div class="capsule-row">
+          <span class="capsule"><span class="dot"></span>PCR</span>
+          <span class="capsule"><span class="dot"></span>DNA Isolation</span>
+          <span class="capsule"><span class="dot"></span>Microbial QC</span>
+          <span class="capsule"><span class="dot"></span>BLAST</span>
+          <span class="capsule"><span class="dot"></span>PyRx</span>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-family:var(--mono); font-size:11.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:10px;">Languages &amp; Tools</h4>
+        <div class="capsule-row">
+          <span class="capsule"><span class="dot"></span>Indonesian — Native</span>
+          <span class="capsule"><span class="dot"></span>English — C1</span>
+          <span class="capsule"><span class="dot"></span>Excel &amp; Sheets</span>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:2rem; text-align:center;">
+      <a href="skill.html" class="btn btn-outline">View All Skills →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact-section section-spacious" id="contact">
+  <div class="container animate">
+    <div class="eyebrow">Get in touch</div>
+    <h2>Let's talk research.</h2>
+    <p>Open to research collaborations, internships, and lab positions in molecular genetics, microbiology, and bioinformatics.</p>
+    <div class="contact-grid">
+      <a href="mailto:azka.emo79@gmail.com" class="contact-item">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">azka.emo79@gmail.com</span>
+      </a>
+      <a href="http://www.linkedin.com/in/azkaemo" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">linkedin.com/in/azkaemo</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">© 2026 Azka Emo — Biotechnology Portfolio · Semarang, Indonesia</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

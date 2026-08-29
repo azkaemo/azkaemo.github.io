@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Academic — Azka Emo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Lora:ital,wght@0,400;1,400;1,500&family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+<style>
+.edu-top{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 20px; margin-bottom:4px; }
+.edu-top h3{ font-family: var(--serif); font-size:21px; font-weight:600; }
+.edu-date{ font-family: var(--mono); font-size:12px; color: var(--teal-deep); }
+.edu-program{ font-style:italic; color: var(--ink-soft); margin-bottom:16px; font-size:14.5px; }
+.gpa-chip{ display:inline-flex; align-items:baseline; gap:6px; font-family: var(--mono); background: var(--teal); color:#06140F; padding:6px 12px; border-radius:100px; font-size:12.5px; margin-bottom:18px; font-weight:600; }
+.gpa-chip b{ font-size:14px; }
+.cred{ border:1px solid var(--line); border-radius: var(--radius); padding:14px 16px; background: var(--bg); }
+.cred .cred-kind{ font-family: var(--mono); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color: var(--violet); margin-bottom:6px; }
+.cred.patent .cred-kind{ color: var(--clay); }
+.cred p{ font-size:13.5px; color: var(--ink-soft); }
+.cred p b{ color: var(--ink); }
+.thesis-box{ background: linear-gradient(135deg, #073B2C, #0A2C22); color:#F2F6F0; border-radius: var(--radius-lg); padding:36px; position:relative; overflow:hidden; }
+.thesis-box::after{ content:"ATCGGCTA ATCGGCTA ATCGGCTA ATCGGCTA"; position:absolute; right:-10px; bottom:-18px; font-family: var(--mono); font-size:46px; letter-spacing:.3em; color: rgba(255,255,255,.06); white-space:nowrap; pointer-events:none; }
+.thesis-box .eyebrow{ color:#A9D6C4; } .thesis-box .eyebrow::before{ background:#A9D6C4; }
+.thesis-box h3{ font-family: var(--serif); font-size:24px; font-weight:600; margin-bottom:6px; max-width:60ch; }
+.thesis-box .thesis-sub{ font-size:13.5px; color:#C9E2D6; margin-bottom:18px; font-family: var(--mono); }
+.thesis-box ul{ padding-left:18px; max-width:62ch; list-style:disc; }
+.thesis-box li{ font-size:14.5px; margin-bottom:8px; color:#E7F1EC; }
+.thesis-box.clickable{ cursor:pointer; }
+.thesis-box .detail-hint{ color:#A9D6C4; position:relative; z-index:1; }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-brand">AZKA<span>·</span>EMO</a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item">
+        <a href="academic.html" class="nav-link active">Academic
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="academic.html#education">Education</a>
+          <a href="academic.html#thesis">Thesis</a>
+          <a href="academic.html#credentials">Certificates &amp; Patents</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="experience.html" class="nav-link">Experience
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="experience.html#ums">Universiti Malaysia Sabah</a>
+          <a href="experience.html#undip">Diponegoro University</a>
+          <a href="experience.html#bbpom">BBPOM Semarang</a>
+        </div>
+      </li>
+      <li><a href="skill.html" class="nav-link">Skills</a></li>
+      <li><a href="project.html" class="nav-link">Research &amp; Honors</a></li>
+    </ul>
+    <div class="nav-social">
+      <a href="mailto:azka.emo79@gmail.com" aria-label="Email">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      </a>
+      <a href="http://www.linkedin.com/in/azkaemo" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+<header class="page-hero container animate">
+  <div class="eyebrow">Academic Background</div>
+  <h1>Education, thesis &amp; credentials.</h1>
+  <p>Formal training in biotechnology, alongside certificates, patents, and current thesis research in molecular docking.</p>
+</header>
+
+<section class="section" id="education">
+  <div class="container animate">
+    <div class="section-head"><h2>Education</h2><span class="section-num">01 / Degree</span></div>
+    <div class="card" style="padding:26px;">
+      <div class="edu-top">
+        <h3>Diponegoro University</h3>
+        <span class="edu-date">Aug 2022 – Jun 2026</span>
+      </div>
+      <div class="edu-program">Undergraduate Biotechnology Program · Semarang, Indonesia</div>
+      <span class="gpa-chip">GPA <b>3.71</b> / 4.00</span>
+      <p style="font-size:14px; color:var(--ink-soft);">
+        Language Proficiency: EnglishScore Core Skills Test (British Council, 2025) — CEFR Level C1, Advanced (Overall Score 570).
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="thesis">
+  <div class="container animate">
+    <div class="section-head"><h2>Thesis</h2><span class="section-num">02 / Current Research</span></div>
+    <div class="thesis-box clickable" tabindex="0" role="button" data-open-modal="modal-thesis">
+      <div class="eyebrow">Research Member · RIIM Kompetisi 2026 — BRIN · May 2025 – Apr 2026</div>
+      <h3>Molecular Characterization and Analysis of Hepatoprotective Potential of <i>Aloe</i> sp. from Bogor and Semarang through Molecular Docking Against THR-β and SIRT1 in Non-Alcoholic Fatty Liver Disease</h3>
+      <div class="thesis-sub">Funded by Badan Riset dan Inovasi Nasional (BRIN)</div>
+      <ul>
+        <li>Performed genetic characterization, molecular docking, and drug-likeness screening of <i>Aloe</i> sp. bioactive compounds against THR-β and SIRT1 as candidates for NAFLD therapy.</li>
+        <li>Produced intellectual outputs including a book copyright and an international scientific journal article, currently under peer review.</li>
+      </ul>
+      <div class="detail-hint">View full thesis details &amp; documentation <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M5 12h16"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== THESIS DETAIL MODAL ========== -->
+<div class="modal-overlay" id="modal-thesis">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
+    <div class="modal-head">
+      <div class="modal-eyebrow">Research Member · RIIM Kompetisi 2026 — BRIN</div>
+      <h3>Molecular Characterization and Analysis of Hepatoprotective Potential of <i>Aloe</i> sp. from Bogor and Semarang through Molecular Docking Against THR-β and SIRT1 in Non-Alcoholic Fatty Liver Disease</h3>
+      <div class="modal-meta">Funded by Badan Riset dan Inovasi Nasional (BRIN) · May 2025 – Apr 2026</div>
+    </div>
+    <div class="modal-body">
+      <h4>Research Focus</h4>
+      <p>Investigation of the potential hepatoprotective activity of <i>Aloe</i> sp. bioactive compounds through a combination of molecular characterization, compound screening, and molecular docking.</p>
+      <h4>Research Workflow</h4>
+      <div class="workflow-row">
+        <span class="workflow-step">Aloe sp. Samples</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Genetic Characterization</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Bioactive Compound Analysis</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Drug-Likeness Screening</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Molecular Docking</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">THR-β &amp; SIRT1</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Potential Hepatoprotective Candidates</span>
+      </div>
+      <h4>Contribution</h4>
+      <ul>
+        <li>Performed genetic characterization of <i>Aloe</i> sp.</li>
+        <li>Conducted molecular docking analysis.</li>
+        <li>Performed drug-likeness screening of bioactive compounds.</li>
+        <li>Investigated candidate compounds against THR-β and SIRT1.</li>
+        <li>Contributed to intellectual outputs associated with the research.</li>
+      </ul>
+      <h4>Research Outputs</h4>
+      <ul>
+        <li>Book Copyright — credential ID pending</li>
+        <li>International Scientific Journal Article — Under Peer Review</li>
+      </ul>
+      <h4>Documentation Photos</h4>
+      <div class="modal-photos">
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/thesis-1.jpg" alt="Thesis documentation 1"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/thesis-2.jpg" alt="Thesis documentation 2"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/thesis-3.jpg" alt="Thesis documentation 3"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/thesis-4.jpg" alt="Thesis documentation 4"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/thesis-5.jpg" alt="Thesis documentation 5"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/thesis-6.jpg" alt="Thesis documentation 6"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/thesis-7.jpg" alt="Thesis documentation 7"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section" id="credentials">
+  <div class="container animate">
+    <div class="section-head"><h2>Certificates, Patents &amp; Copyrights</h2><span class="section-num">03 / Credentials</span></div>
+    <div class="grid-2">
+      <div class="cred">
+        <div class="cred-kind">Certificate</div>
+        <p><b>Algae Biotechnology</b> — University of California San Diego (2024)</p>
+      </div>
+      <div class="cred">
+        <div class="cred-kind">Certificate</div>
+        <p><b>Applied Bioinformatics Specialization</b> — University of California San Diego (2025)</p>
+      </div>
+      <div class="cred patent">
+        <div class="cred-kind">Patent</div>
+        <p><b>Aplikasi Teknologi Cat Aromaterapi Sebagai Antimicrobial Paint dan Strategi Pengembangannya</b> — EC002024209017 (Issued Sep 2024)</p>
+      </div>
+      <div class="cred patent">
+        <div class="cred-kind">Copyright</div>
+        <p><b>Buku Panduan Inovasi Produk Lokal Berbasis Mangrove dan Rajungan di Desa Betahwalang</b> — EC002025131360_000971621 (Issued Sep 2025)</p>
+      </div>
+    </div>
+    <div class="cred" style="margin-top:22px;">
+      <div class="cred-kind" style="color:var(--teal-deep);">Speaker</div>
+      <p><b>Research School 1 — Biology Department of Diponegoro University.</b> Delivered "LKTI 101: Roadmap to Winning Scientific Writing Competitions" to ~100 students, covering research ideation, roadmap planning, manuscript structuring, and competition strategies; mentored 6 students on their own competition projects.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="container animate">
+    <div class="eyebrow">Get in touch</div>
+    <h2>Let's talk research.</h2>
+    <p>Open to research collaborations, internships, and lab positions.</p>
+    <div class="contact-links">
+      <a href="mailto:azka.emo79@gmail.com" class="contact-link">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        <span>azka.emo79@gmail.com</span>
+      </a>
+      <a href="http://www.linkedin.com/in/azkaemo" target="_blank" rel="noopener" class="contact-link">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">© 2026 Azka Emo — Biotechnology Portfolio · Semarang, Indonesia</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>

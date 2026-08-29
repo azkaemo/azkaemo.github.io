@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Experience — Azka Emo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Lora:ital,wght@0,400;1,400;1,500&family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-brand">AZKA<span>·</span>EMO</a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item">
+        <a href="academic.html" class="nav-link">Academic
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="academic.html#education">Education</a>
+          <a href="academic.html#thesis">Thesis</a>
+          <a href="academic.html#credentials">Certificates &amp; Patents</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="experience.html" class="nav-link active">Experience
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="experience.html#ums">Universiti Malaysia Sabah</a>
+          <a href="experience.html#undip">Diponegoro University</a>
+          <a href="experience.html#bbpom">BBPOM Semarang</a>
+        </div>
+      </li>
+      <li><a href="skill.html" class="nav-link">Skills</a></li>
+      <li><a href="project.html" class="nav-link">Research &amp; Honors</a></li>
+    </ul>
+    <div class="nav-social">
+      <a href="mailto:azka.emo79@gmail.com" aria-label="Email">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      </a>
+      <a href="http://www.linkedin.com/in/azkaemo" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+<header class="page-hero container animate">
+  <div class="eyebrow">Work Experience</div>
+  <h1>Lab &amp; field work.</h1>
+  <p>Research internships and lab assistant roles across academic and regulatory institutions in Malaysia and Indonesia.</p>
+</header>
+
+<section class="section">
+  <div class="container animate">
+    <p class="lede" style="margin-bottom:10px;">Click any entry to see the full detail, key skills, and photos.</p>
+    <div class="exp-list">
+
+      <div class="exp-item" id="ums" tabindex="0" role="button" data-open-modal="modal-ums">
+        <div class="exp-num">01</div>
+        <div>
+          <div class="exp-org-row">
+            <div><span class="exp-org">Universiti Malaysia Sabah</span> <span class="exp-loc">— Sabah, Malaysia</span></div>
+            <div class="exp-date">Apr 2025 – May 2025</div>
+          </div>
+          <div class="exp-role">Molecular Genetics Research Intern</div>
+          <p class="exp-desc">Conducted PCR-based molecular characterization of 30 <i>Burkholderia pseudomallei</i> isolates from multiple locations in Sabah, Malaysia, using multiple primer sets under the supervision of Dr. Lucky Goh Poh Wah.</p>
+        </div>
+      </div>
+
+      <div class="exp-item" id="ge" tabindex="0" role="button" data-open-modal="modal-ge">
+        <div class="exp-num">02</div>
+        <div>
+          <div class="exp-org-row">
+            <div><span class="exp-org">Diponegoro University</span> <span class="exp-loc">— Semarang, Indonesia</span></div>
+            <div class="exp-date">Jul 2025 – Dec 2025</div>
+          </div>
+          <div class="exp-role">Genetic Engineering Laboratory Assistant</div>
+          <p class="exp-desc">Assisted in conducting molecular biology experiments through DNA isolation, quantification, PCR amplification, gel electrophoresis, sequencing, cloning, and transformation culture.</p>
+        </div>
+      </div>
+
+      <div class="exp-item" id="basicbio" tabindex="0" role="button" data-open-modal="modal-basicbio">
+        <div class="exp-num">03</div>
+        <div>
+          <div class="exp-org-row">
+            <div><span class="exp-org">Diponegoro University</span> <span class="exp-loc">— Semarang, Indonesia</span></div>
+            <div class="exp-date">Jul 2025 – Dec 2025</div>
+          </div>
+          <div class="exp-role">Basic Biology Laboratory Assistant</div>
+          <p class="exp-desc">Mentored junior students during fundamental biology laboratory sessions, supporting experiments on cell microscopy, photosynthesis, respiration, reproduction, and microbial biodiversity, with responsibilities in preparing materials and ensuring lab safety.</p>
+        </div>
+      </div>
+
+      <div class="exp-item" id="undip" tabindex="0" role="button" data-open-modal="modal-microbio">
+        <div class="exp-num">04</div>
+        <div>
+          <div class="exp-org-row">
+            <div><span class="exp-org">Diponegoro University</span> <span class="exp-loc">— Semarang, Indonesia</span></div>
+            <div class="exp-date">Feb 2025 – Jun 2025</div>
+          </div>
+          <div class="exp-role">General Microbiology Laboratory Assistant</div>
+          <p class="exp-desc">Assisted in supervising students during microbiology laboratory sessions, covering microbial isolation and enumeration, culturing, identification techniques, and biosafety compliance throughout practical activities.</p>
+        </div>
+      </div>
+
+      <div class="exp-item" id="bbpom" tabindex="0" role="button" data-open-modal="modal-bbpom">
+        <div class="exp-num">05</div>
+        <div>
+          <div class="exp-org-row">
+            <div><span class="exp-org">Balai Besar Pengawas Obat dan Makanan</span> <span class="exp-loc">— Semarang, Indonesia</span></div>
+            <div class="exp-date">Jul 2024 – Aug 2024</div>
+          </div>
+          <div class="exp-role">Microbiology Laboratory Intern</div>
+          <p class="exp-desc">Conducted microbiological testing of cosmetic and pharmaceutical products from Central Java manufacturers, following ISO 22717:2015 standards for detecting <i>Pseudomonas aeruginosa</i> contamination.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= DETAIL MODALS ================= -->
+
+<div class="modal-overlay" id="modal-ums">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-head">
+      <div class="modal-eyebrow">Universiti Malaysia Sabah — Sabah, Malaysia</div>
+      <h3>Molecular Genetics Research Intern</h3>
+      <div class="modal-meta">April – May 2025</div>
+    </div>
+    <div class="modal-body">
+      <h4>PCR-Based Molecular Characterization of <i>Burkholderia pseudomallei</i></h4>
+      <p>During an international research internship, I conducted molecular characterization of 30 <i>Burkholderia pseudomallei</i> isolates collected from multiple locations across Sabah, Malaysia.</p>
+      <h4>Key Responsibilities</h4>
+      <ul>
+        <li>Conducted PCR-based molecular characterization.</li>
+        <li>Worked with multiple primer sets for molecular analysis.</li>
+        <li>Processed bacterial isolates for molecular characterization.</li>
+        <li>Conducted research activities under the supervision of Dr. Lucky Goh Poh Wah.</li>
+      </ul>
+      <h4>Key Skills</h4>
+      <div class="tag-row">
+        <span class="tag">PCR</span><span class="tag">Molecular Characterization</span><span class="tag">Bacterial Genetics</span><span class="tag">Research Laboratory</span>
+      </div>
+      <div class="modal-photos">
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ums-1.jpg" alt="UMS Sabah internship documentation 1"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ums-2.jpg" alt="UMS Sabah internship documentation 2"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ums-3.jpg" alt="UMS Sabah internship documentation 3"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ums-4.jpg" alt="UMS Sabah internship documentation 4"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ums-5.jpg" alt="UMS Sabah internship documentation 5"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ums-6.jpg" alt="UMS Sabah internship documentation 6"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-ge">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-head">
+      <div class="modal-eyebrow">Universitas Diponegoro — Semarang, Indonesia</div>
+      <h3>Genetic Engineering Laboratory Assistant</h3>
+      <div class="modal-meta">July – December 2025</div>
+    </div>
+    <div class="modal-body">
+      <p>Supported molecular biology laboratory activities across the full experimental workflow:</p>
+      <div class="workflow-row">
+        <span class="workflow-step">DNA Isolation</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">DNA Quantification</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">PCR</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Gel Electrophoresis</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Sequencing</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Cloning</span><span class="workflow-arrow">→</span>
+        <span class="workflow-step">Transformation</span>
+      </div>
+      <p>In addition to laboratory work, assisted students during practical sessions and supported the implementation of experimental procedures.</p>
+      <div class="modal-photos">
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ge-1.jpg" alt="Genetic Engineering Lab documentation 1"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ge-2.jpg" alt="Genetic Engineering Lab documentation 2"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ge-3.jpg" alt="Genetic Engineering Lab documentation 3"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ge-4.jpg" alt="Genetic Engineering Lab documentation 4"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-ge-5.jpg" alt="Genetic Engineering Lab documentation 5"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-basicbio">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-head">
+      <div class="modal-eyebrow">Universitas Diponegoro — Semarang, Indonesia</div>
+      <h3>Basic Biology Laboratory Assistant</h3>
+      <div class="modal-meta">July – December 2025</div>
+    </div>
+    <div class="modal-body">
+      <p>Mentored junior students during laboratory sessions covering:</p>
+      <div class="tag-row">
+        <span class="tag">Cell Microscopy</span><span class="tag">Photosynthesis</span><span class="tag">Respiration</span><span class="tag">Reproduction</span><span class="tag">Microbial Biodiversity</span>
+      </div>
+      <p style="margin-top:16px;">Also supported material preparation and laboratory safety.</p>
+      <div class="modal-photos">
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-basicbio-1.jpg" alt="Basic Biology Lab documentation 1"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-basicbio-2.jpg" alt="Basic Biology Lab documentation 2"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-basicbio-3.jpg" alt="Basic Biology Lab documentation 3"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-basicbio-4.jpg" alt="Basic Biology Lab documentation 4"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-microbio">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-head">
+      <div class="modal-eyebrow">Universitas Diponegoro — Semarang, Indonesia</div>
+      <h3>General Microbiology Laboratory Assistant</h3>
+      <div class="modal-meta">February – June 2025</div>
+    </div>
+    <div class="modal-body">
+      <p>Supported microbiology laboratory activities involving:</p>
+      <ul>
+        <li>Microbial isolation and enumeration</li>
+        <li>Microbial culturing</li>
+        <li>Identification techniques</li>
+        <li>Biosafety practices during practical activities</li>
+      </ul>
+      <div class="modal-photos">
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-microbio-1.jpg" alt="General Microbiology Lab documentation 1"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-microbio-2.jpg" alt="General Microbiology Lab documentation 2"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-microbio-3.jpg" alt="General Microbiology Lab documentation 3"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-microbio-4.jpg" alt="General Microbiology Lab documentation 4"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-bbpom">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-head">
+      <div class="modal-eyebrow">Balai Besar Pengawas Obat dan Makanan — Semarang</div>
+      <h3>Microbiology Laboratory Intern</h3>
+      <div class="modal-meta">July – August 2024</div>
+    </div>
+    <div class="modal-body">
+      <p>Conducted microbiological testing of cosmetic and pharmaceutical products from Central Java manufacturers, following ISO 22717:2015 for the detection of <i>Pseudomonas aeruginosa</i> contamination.</p>
+      <h4>Key Skills</h4>
+      <div class="tag-row">
+        <span class="tag">Microbial Testing</span><span class="tag">Quality Control</span><span class="tag">Pharmaceutical &amp; Cosmetic Samples</span><span class="tag">ISO 22717:2015</span>
+      </div>
+      <div class="modal-photos">
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-bbpom-1.jpg" alt="BBPOM Semarang internship documentation 1"></div>
+        <div class="photo-slot photo-slot--rect photo-slot--filled"><img src="images/exp-bbpom-2.jpg" alt="BBPOM Semarang internship documentation 2"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="contact-section" id="contact">
+  <div class="container animate">
+    <div class="eyebrow">Get in touch</div>
+    <h2>Let's talk research.</h2>
+    <p>Open to research collaborations, internships, and lab positions.</p>
+    <div class="contact-links">
+      <a href="mailto:azka.emo79@gmail.com" class="contact-link">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        <span>azka.emo79@gmail.com</span>
+      </a>
+      <a href="http://www.linkedin.com/in/azkaemo" target="_blank" rel="noopener" class="contact-link">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">© 2026 Azka Emo — Biotechnology Portfolio · Semarang, Indonesia</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
